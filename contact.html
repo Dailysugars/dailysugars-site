@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Description (150-160 caractere, apare în Google Search) -->
+        <meta name="description" content="Get in touch with Daily Sugars for business inquiries, collaborations, sponsorships, or media opportunities.">
+
+        <!-- Open Graph (pentru share pe Facebook, Instagram, etc.) -->
+        <meta property="og:title" content="Contact Daily Sugars">
+        <meta property="og:description" content="Reach out to Adrian Radion for partnerships and collaborations.">
+        <meta property="og:image" content="https://dailysugars.com/banner_Fotor.jpg">
+        <meta property="og:url" content="https://dailysugars.com/index.html">
+        <meta property="og:type" content="website">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <link rel="apple-touch-icon" href="android-chrome-192x192.png">
+        <meta name="theme-color" content="#333333">
+        <title>Daily Sugars - Travel Vlogger</title>
+    </head>
+    <body>
+        <div id="nav-placeholder"></div>
+
+        <main class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <h1 class="mb-4 text-center">GET IN TOUCH</h1>
+                    <p class="text-center text-secondary mb-5">
+                        For business inquiries, collaborations, or just to say hi, fill out the form below.
+                    </p>
+
+                    <!--
+                        Acest formular e pregătit pentru Netlify Forms (gratuit,
+                        nelimitat, fără cont extern) — funcționează automat DOAR
+                        dacă site-ul e găzduit pe Netlify. Pe orice altă găzduire,
+                        JS-ul din logic.js sare automat pe trimitere prin mailto:,
+                        deci formularul nu se strică niciodată.
+
+                        Pas obligatoriu după publicare pe Netlify (o singură dată):
+                        Site settings → Forms → Form notifications → adaugă
+                        "Email notification" cu adresa din config.js, ca mesajele
+                        să ajungă direct pe email, nu doar în dashboard.
+                    -->
+                    <form
+                        id="contactForm"
+                        name="contact"
+                        method="POST"
+                        data-netlify="true"
+                        data-netlify-honeypot="bot-field"
+                        class="bg-dark p-4 rounded border border-secondary">
+
+                        <input type="hidden" name="form-name" value="contact">
+                        <p class="d-none">
+                            <label>Nu completa acest câmp dacă ești om: <input name="bot-field"></label>
+                        </p>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="userName" class="form-label">Name</label>
+                                <input type="text" name="name" class="form-control bg-dark text-white border-secondary" id="userName" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6 mt-3 mt-md-0">
+                                <label for="userEmail" class="form-label">Email address</label>
+                                <input type="email" name="email" class="form-control bg-dark text-white border-secondary" id="userEmail" placeholder="name@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="inquiryType" class="form-label">Subject of Inquiry</label>
+                            <select class="form-select bg-dark text-white border-secondary" id="inquiryType" name="subject">
+                                <option selected>Choose a category...</option>
+                                <option value="sponsorship">Brand Sponsorship / Partnership</option>
+                                <option value="collab">Content Collaboration</option>
+                                <option value="media">Media / Press Interview</option>
+                                <option value="general">General Inquiry / Fan Mail</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="userMessage" class="form-label">Message</label>
+                            <textarea name="message" class="form-control bg-dark text-white border-secondary" id="userMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <div id="formStatus" class="alert alert-success d-none" role="alert"></div>
+
+                        <div class="d-grid">
+                            <button type="button" class="btn btn-danger btn-lg" id="submitBtn">Send Message</button>
+                        </div>
+                        <p class="text-secondary small text-center mt-3 mb-0">
+                            Dacă site-ul e găzduit pe Netlify, mesajul se trimite direct. Altfel, se deschide aplicația ta de email cu mesajul precompletat.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <div id="footer-placeholder"></div>
+        <script src="config.js"></script>
+        <script src="logic.js"></script>
+    </body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Description (150-160 caractere, apare în Google Search) -->
+        <meta name="description" content="All Daily Sugars links in one place: YouTube, Instagram, TikTok, Facebook, and partner channels.">
+
+        <!-- Open Graph (pentru share pe Facebook, Instagram, etc.) -->
+        <meta property="og:title" content="Daily Sugars - Links & Partners">
+        <meta property="og:description" content="Follow Adrian Radion across all social media platforms and partner channels.">
+        <meta property="og:image" content="https://dailysugars.com/banner_Fotor.jpg">
+        <meta property="og:url" content="https://dailysugars.com/index.html">
+        <meta property="og:type" content="website">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <link rel="apple-touch-icon" href="android-chrome-192x192.png">
+        <meta name="theme-color" content="#333333">
+        <title>Daily Sugars - Links & Parteneri</title>
+    </head>
+    <body>
+        <div id="nav-placeholder"></div>
+
+        <main class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+
+                    <h1 class="mb-2 text-center">LINKS & PARTENERI</h1>
+                    <p class="text-center text-secondary mb-5">
+                        Tot ce ai nevoie într-un singur loc: rețele sociale și parteneri Daily Sugars.
+                    </p>
+
+                    <h4 class="text-secondary text-uppercase mb-3">Parteneri</h4>
+                    <div id="partner-links-list" class="link-btn-list mb-3">
+                        <!-- generat automat din config.js -> CONFIG.partnerLinks -->
+                    </div>
+
+                    <div id="partner-links-empty" class="text-center bg-dark border border-secondary rounded p-4 mb-5 d-none">
+                        <p class="mb-2">Momentan nu există parteneri afișați aici.</p>
+                        <p class="text-secondary small mb-3">Ești un brand interesat de o colaborare?</p>
+                        <a href="contact.html" class="btn btn-outline-danger">Hai să discutăm</a>
+                    </div>
+
+                    <h4 class="text-secondary text-uppercase mb-3">Urmărește-mă</h4>
+                    <div id="social-links-list" class="link-btn-list mb-5">
+                        <!-- generat automat din config.js -> CONFIG.socialLinks -->
+                    </div>
+
+                </div>
+            </div>
+        </main>
+
+        <div id="footer-placeholder"></div>
+        <script src="config.js"></script>
+        <script src="logic.js"></script>
+    </body>
+</html>
