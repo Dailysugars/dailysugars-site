@@ -179,12 +179,6 @@ function initApp() {
     updateClocks();
     setInterval(updateClocks, 1000);
 
-    // Event Listener Formular
-    const submitBtn = document.getElementById('submitBtn');
-    if (submitBtn) {
-        submitBtn.addEventListener('click', handleFormSubmit);
-    }
-
     // Pagina de linkuri (dacă e cazul)
     renderLinksPage();
     // Update audience page date
