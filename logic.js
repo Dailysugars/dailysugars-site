@@ -22,7 +22,6 @@ const components = {
             </div>
             <ul class="nav-links d-flex mb-0">
                 <li><a class="bar_block" href="index.html">Home</a></li>
-                <li><a class="bar_block" href="links.html">Links</a></li>
                 <li><a class="bar_block" href="about.html">About</a></li>
                 <li><a class="bar_block" href="audience.html">Audience</a></li>
                 <li><a class="bar_block" href="contact.html">Contact</a></li>

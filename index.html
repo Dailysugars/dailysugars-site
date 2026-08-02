@@ -6,16 +6,17 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <!-- Description (150-160 caractere, apare în Google Search) -->
         <meta name="description" content="Daily Sugars - Adrian Radion travel vlogger. Explore the world through authentic, cinematic travel vlogs from a digital nomad perspective.">
+        <link rel="canonical" href="https://dailysugars.com/">
 
         <!-- Open Graph (pentru share pe Facebook, Instagram, etc.) -->
         <meta property="og:title" content="Daily Sugars - Travel Vlogger">
         <meta property="og:description" content="Join Adrian Radion on authentic travel adventures. Minimalist lifestyle, road trips, and cinematic exploration.">
         <meta property="og:image" content="https://dailysugars.com/banner_Fotor.jpg">
-        <meta property="og:url" content="https://dailysugars.com/index.html">
+        <meta property="og:url" content="https://dailysugars.com/">
         <meta property="og:type" content="website">
 
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
         <link href="styles.css" rel="stylesheet">
         <link rel="icon" type="image/x-icon" href="favicon.ico">
         <link rel="apple-touch-icon" href="android-chrome-192x192.png">
@@ -46,6 +47,24 @@
             </div>
             <p class="hero-subtitle">DailySugars (Adrian Radion) - Travel Vlogger</p>
         </div>
+        <main class="container mb-5">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+
+                    <h4 class="text-secondary text-uppercase mb-3">Parteneri</h4>
+                    <div id="partner-links-list" class="link-btn-list mb-5">
+                        <!-- generat automat din config.js -> CONFIG.partnerLinks -->
+                    </div>
+
+                    <div id="partner-links-empty" class="text-center bg-dark border border-secondary rounded p-4 mb-5 d-none">
+                        <p class="mb-2">Momentan nu există parteneri afișați aici.</p>
+                        <p class="text-secondary small mb-3">Ești un brand interesat de o colaborare?</p>
+                        <a href="contact.html" class="btn btn-outline-danger">Hai să discutăm</a>
+                    </div>
+
+                </div>
+            </div>
+        </main>
         <div id="footer-placeholder"></div>
         <script src="config.js"></script>
         <script src="logic.js"></script>

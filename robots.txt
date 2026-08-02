@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.dailysugars.com/sitemap.xml
+
+Sitemap: https://dailysugars.com/sitemap.xml
