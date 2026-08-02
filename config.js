@@ -23,22 +23,27 @@ const CONFIG = {
 
     // ------------------------------------------------------------
     // 2. FUS ORAR ADRIAN
-    // Ceasul "ADRIAN'S TIME" din bara de sus se calculează din
-    // valoarea de mai jos. Când Adrian se mută în altă țară,
-    // schimbă DOAR aceste două rânduri.
+    // Ceasul "ADRIAN'S TIME" din bara de sus se calculeaza din
+    // valoarea de mai jos. Cand Adrian se muta in alta tara,
+    // schimba DOAR randul de mai jos.
     //
-    // Lista completă de fusuri orare acceptate (caută-ți orașul):
+    // Se afiseaza doar ora, NU si orasul — decizie deliberata,
+    // din motive de intimitate. Nu adauga aici o eticheta cu
+    // locatia decat daca Adrian cere explicit asta.
+    //
+    // Lista completa de fusuri orare acceptate (cauta-ti orasul):
     // https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+    // Atentie: identificatorul are underscore, nu spatiu
+    // (corect: "Asia/Kuala_Lumpur" — gresit: "Asia/Kuala Lumpur").
     // Exemple: "Europe/Bucharest", "Asia/Tokyo", "America/New_York"
     // ------------------------------------------------------------
-    adrianTimezone: "Asia/Kuala_Lumpur",
-    adrianLocationLabel: "Kuala Lumpur, Malaysia",
+    adrianTimezone: "Europe/Istanbul",
 
 
     // ------------------------------------------------------------
     // 3. REȚELE SOCIALE
-    // Apar automat în footer (pe toate paginile) și pe pagina
-    // "Links & Parteneri". Poți edita URL-urile sau eticheta.
+    // Apar automat în footer, pe toate paginile site-ului.
+    // Poți edita URL-urile sau eticheta afișată (handle).
     // ------------------------------------------------------------
     socialLinks: [
         { name: "YouTube",   url: "https://www.youtube.com/@DailySugars",  handle: "Daily Sugars" },
@@ -51,8 +56,8 @@ const CONFIG = {
 
     // ------------------------------------------------------------
     // 4. PARTENERI / SPONSORI / LINKURI AFILIATE
-    // Fiecare rând de mai jos devine automat un buton mare pe
-    // pagina "Links & Parteneri" (links.html).
+    // Fiecare bloc de mai jos devine automat un buton mare în
+    // secțiunea "Partners" de pe prima pagină (index.html).
     //
     // CA SĂ ADAUGI UN PARTENER NOU: copiază exact blocul dintre
     // { și }, lipește-l pe un rând nou în lista de mai jos, și
@@ -84,7 +89,7 @@ const CONFIG = {
 
 
     ],
-    audienceLastUpdated: 'July 2026',  // schimbă data când actualizezi stats
+    audienceLastUpdated: 'August 2026',  // schimbă data când actualizezi stats
 
 
 };
