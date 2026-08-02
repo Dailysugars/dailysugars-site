@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ro">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -92,8 +92,8 @@
 
                         <div class="mb-3">
                             <label for="inquiryType" class="form-label">Subject of Inquiry</label>
-                            <select class="form-select bg-dark text-white border-secondary" id="inquiryType" name="subject">
-                                <option selected>Choose a category...</option>
+                            <select class="form-select bg-dark text-white border-secondary" id="inquiryType" name="subject" required>
+                                <option value="" disabled selected>Choose a category...</option>
                                 <option value="sponsorship">Brand Sponsorship / Partnership</option>
                                 <option value="collab">Content Collaboration</option>
                                 <option value="media">Media / Press Interview</option>
@@ -106,13 +106,12 @@
                             <textarea name="message" class="form-control bg-dark text-white border-secondary" id="userMessage" rows="5" placeholder="Write your message here..." required></textarea>
                         </div>
 
-                        <div id="formStatus" class="alert alert-success d-none" role="alert"></div>
-
                         <div class="d-grid">
                             <button type="submit" class="btn btn-danger btn-lg" id="submitBtn">Send Message</button>
                         </div>
                         <p class="text-secondary small text-center mt-3 mb-0">
-                            Dacă site-ul e găzduit pe Netlify, mesajul se trimite direct. Altfel, se deschide aplicația ta de email cu mesajul precompletat.
+                            We usually reply within 2 business days. You can also reach us directly at
+                            <a href="mailto:contact@dailysugars.com" class="text-danger">contact@dailysugars.com</a>.
                         </p>
                     </form>
                 </div>

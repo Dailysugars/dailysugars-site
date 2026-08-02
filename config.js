@@ -72,14 +72,14 @@ const CONFIG = {
         {
          name: "Heymondo International",
          url: "https://heymondo.com/?utm_medium=Afiliado&utm_source=DAILYSUGARS&utm_campaign=PRINCIPAL&cod_descuento=DAILYSUGARS&ag_campaign=DAILYSUGARS&agencia=R8zMBxuIzEexWHBHyr8hBAve7a8ISN4AA2dpmDB1",
-         description: "Reducere 5%",
-         badge: "Partener"
+         description: "5% discount",
+         badge: "Partner"
         },
         {
          name: "Heymondo Romania",
          url: "https://heymondo.ro/?utm_medium=Afiliado&utm_source=DAILYSUGARS_RO&utm_campaign=PRINCIPAL&cod_descuento=DAILYSUGARS_RO&ag_campaign=BIO&agencia=JIUrHIKIGbQBPUnvhtsGWY1nJmOQVWeY7kmkk5W9",
-         description: "Reducere 5%",
-         badge: "Partener"
+         description: "5% discount",
+         badge: "Partner"
         },
 
 
