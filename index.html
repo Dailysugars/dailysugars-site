@@ -33,7 +33,18 @@
         <title>Daily Sugars - Travel Vlogger</title>
     </head>
     <body>
-        <div id="nav-placeholder"></div>
+        <nav class="navbar-custom d-flex justify-content-between align-items-center px-4 border-bottom border-danger">
+            <div class="time-tracker text-start py-2">
+                <span class="text-secondary small me-3">LOCAL: <span id="userTime" class="text-white fw-bold">--:--:--</span></span>
+                <span class="text-danger small fw-bold">ADRIAN'S TIME: <span id="adrianTime" class="text-white">--:--:--</span></span>
+            </div>
+            <ul class="nav-links d-flex mb-0">
+                <li><a class="bar_block" href="/">Home</a></li>
+                <li><a class="bar_block" href="about.html">About</a></li>
+                <li><a class="bar_block" href="audience.html">Audience</a></li>
+                <li><a class="bar_block" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
         <div class="hero-container">
             <h1 class="hero-title">DAILY SUGARS</h1>
             <picture>
@@ -54,12 +65,6 @@
                     <h4 class="text-secondary text-uppercase mb-3">Parteneri</h4>
                     <div id="partner-links-list" class="link-btn-list mb-5">
                         <!-- generat automat din config.js -> CONFIG.partnerLinks -->
-                    </div>
-
-                    <div id="partner-links-empty" class="text-center bg-dark border border-secondary rounded p-4 mb-5 d-none">
-                        <p class="mb-2">Momentan nu există parteneri afișați aici.</p>
-                        <p class="text-secondary small mb-3">Ești un brand interesat de o colaborare?</p>
-                        <a href="contact.html" class="btn btn-outline-danger">Hai să discutăm</a>
                     </div>
 
                 </div>
